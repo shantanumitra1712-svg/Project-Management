@@ -1,0 +1,25 @@
+{
+  "name": "project-management",
+  "version": "1.0.0",
+  "description": "a project management application for beginners",
+  "keywords": [
+    "backend",
+    "API",
+    "creation"
+  ],
+  "homepage": "https://github.com/shantanumitra1712-svg/Project-Management#readme",
+  "bugs": {
+    "url": "https://github.com/shantanumitra1712-svg/Project-Management/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shantanumitra1712-svg/Project-Management.git"
+  },
+  "license": "ISC",
+  "author": "Shantanu Mitra",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  }
+}
